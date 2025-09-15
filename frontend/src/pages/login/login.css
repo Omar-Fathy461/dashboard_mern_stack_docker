@@ -1,0 +1,37 @@
+form {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 400px;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    align-items: center;
+    gap: 1.5rem;
+    border-radius: 10px;
+
+    background: #3e353592;
+    padding: 10px;
+}
+
+form div {
+    grid-column: span 12;
+    color: red;
+}
+
+form div input {
+    border-radius: 10px;
+    width: 100%;
+    padding: 10px;
+}
+
+form p {
+    grid-column: span 12;
+}
+
+form .submit-btn {
+    grid-column: span 12;
+    background: #000;
+    color: white;
+    padding: 10px;
+}

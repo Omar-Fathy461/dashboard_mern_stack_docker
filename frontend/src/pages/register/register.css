@@ -1,0 +1,79 @@
+form {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 400px;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    align-items: center;
+    gap: 1rem;
+    border-radius: 10px;
+
+    background-color: #0e1127;
+    color: white;
+    padding: 10px;
+}
+
+form div {
+    grid-column: span 12;
+    color: red;
+}
+
+form div label {
+    color: white;
+}
+
+form div input {
+    border-radius: 10px;
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.068);
+    backdrop-filter: blur(30px);
+    color: white;
+}
+
+form p {
+    grid-column: span 12;
+    margin-block: 0;
+}
+
+form p a {
+    color: white
+}
+
+form .submit-btn {
+    grid-column: span 12;
+    background: linear-gradient(135deg, #0e1127, #2a1f4d, #3b1c32);
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    position: relative;
+}
+
+
+
+form .submit-btn .btn-loader {
+    width: 20px !important;
+    height: 20px !important;
+    border: 5px solid #FFF;
+    border-bottom-color: transparent;
+    border-radius: 50%;
+    display: inline-block;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+}
+
+@keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
